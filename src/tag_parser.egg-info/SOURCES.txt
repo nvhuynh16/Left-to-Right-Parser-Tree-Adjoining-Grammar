@@ -1,0 +1,16 @@
+README.md
+pyproject.toml
+src/tag_parser/__init__.py
+src/tag_parser/advanced_parser.py
+src/tag_parser/full_parser.py
+src/tag_parser/grammar.py
+src/tag_parser/matrix_ops.py
+src/tag_parser/parser.py
+src/tag_parser/tree_structures.py
+src/tag_parser.egg-info/PKG-INFO
+src/tag_parser.egg-info/SOURCES.txt
+src/tag_parser.egg-info/dependency_links.txt
+src/tag_parser.egg-info/requires.txt
+src/tag_parser.egg-info/top_level.txt
+src/tag_parser/utils/__init__.py
+tests/test_parser.py
